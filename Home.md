@@ -21,4 +21,4 @@ We are the coolest team around
 - Part 2
      - [Storyboard]
      - [CRC Cards](https://github.com/CMPUT301W24T01/noRAM/wiki/Part2_CRC_Cards)
-     - [Backlog]
+     - [Backlog](https://github.com/CMPUT301W24T01/noRAM/wiki/Part2_Backlog)
