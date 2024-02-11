@@ -8,4 +8,4 @@ cboyles Semicarlin
 staskovi ServingCoder
 gdumouli gdumouli
 
-Project Part 2: 
+Project Part 2: [Link](https://github.com/CMPUT301W24T01/noRAM/wiki/Project-Part-2)
