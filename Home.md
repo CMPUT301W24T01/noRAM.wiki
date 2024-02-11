@@ -1,5 +1,7 @@
 # Welcome to the noRAM wiki!
 
+We are the coolest team around 
+
 ## Team Members
 
 | Name          | CCID          |
@@ -11,4 +13,12 @@
 | staskovi      | ServingCoder  |
 | gdumouli      | gdumouli      | 
 
-## Project Part 2: [HyperLink](https://github.com/CMPUT301W24T01/noRAM/wiki/Project-Part-2)
+## Project Milestones 
+
+- Part 1
+     - [Team](https://github.com/CMPUT301W24T01/noRAM/tree/master/doc)
+
+- Part 2
+     - [Storyboard]
+     - [CRC Cards]
+     - [Backlog]
