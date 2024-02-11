@@ -1,14 +1,14 @@
 ## Product Backlog
 
-[Team Kanboard](https://github.com/orgs/CMPUT301W24T01/projects/1)
+[Team Kanboard]
 
 ## Storyboard
 
-[Storyboard](https://github.com/CMPUT301W24T01/noRAM/tree/master/Project_Part_2/StoryBoard)
+[Storyboard]
 
 ## Object-Oriented Analysis
 
-[CRC Cards](https://github.com/CMPUT301W24T01/noRAM/tree/master/Project_Part_2/CRC_Cards)
+[CRC Cards]
 
 
 
