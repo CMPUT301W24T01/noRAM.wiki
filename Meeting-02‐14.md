@@ -3,7 +3,9 @@ ALL: Project Backlog Complete in group sessions. CRC cards completed. Storyboard
 
 ## What are we doing?
 ALL: Add arrows to finish off storyboard
+
 COLE: setup android project
+
 CHRISTIAAN: setup database
 
 ## What is blocking?
