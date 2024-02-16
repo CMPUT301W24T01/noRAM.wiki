@@ -1,8 +1,6 @@
 ## Frozen Backlog
 
 
-
-
 ### Comments
 
 - The diagram was done collaboratively by the entire team
@@ -24,7 +22,7 @@
   </tr>
 </table>
 
-### Effective Use of Labels to Distinguish between User Stories: Administrator, Attendee and Organizer
+### Labels for Different User Stories: Administrator, Attendee and Organizer
 <div style="display: flex;">
     <div style="flex: 33.33%;">
         <img src="https://github.com/CMPUT301W24T01/noRAM/blob/sandra/part2_res/admin.png?raw=true" alt="Admin" style="width: 100%;">
@@ -39,7 +37,7 @@
 
 
 
-### Examples Delegating Issues to Low, Medium and High Risk
+### Delegating Issues to Low, Medium and High Risk
 <table>
   <tr><td align="center"><img src="https://github.com/CMPUT301W24T01/noRAM/blob/sandra/part2_res/example1.png?raw=true" alt="Issue 1/4" style="width: 200px;"/></td>
 <td align="center"><img src="https://github.com/CMPUT301W24T01/noRAM/blob/sandra/part2_res/example2.png?raw=true" alt="Issue Low 2/4" style="width: 200px;"/></td></tr>
@@ -52,8 +50,7 @@
 </table>
 
 
-### Creating a Team Kanboard and Utilizing the Backlog
-
+### Team Kanboard and Backlog
 <div style="display: flex;">
     <div style="flex: 50%;">
         <img src="https://github.com/CMPUT301W24T01/noRAM/blob/sandra/part2_res/backlog.png?raw=true" alt="Backlog1" style="width: 100%;">
@@ -63,7 +60,7 @@
     </div>
 </div>
 
-### Identifying and Planning the Tasks to be Completed by the Halfway Checkpoint
+### Halfway Checkpoint Tasks
 
 ![Halfway](https://github.com/CMPUT301W24T01/noRAM/blob/sandra/part2_res/Halfway.png?raw=true)
 
