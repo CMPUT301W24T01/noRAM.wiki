@@ -37,7 +37,7 @@
 
 
 
-### Delegating Issues to Low, Medium and High Risk
+### Delegating Issues to Low, Medium or High Risk
 <table>
   <tr><td align="center"><img src="https://github.com/CMPUT301W24T01/noRAM/blob/sandra/part2_res/example1.png?raw=true" alt="Issue 1/4" style="width: 200px;"/></td>
 <td align="center"><img src="https://github.com/CMPUT301W24T01/noRAM/blob/sandra/part2_res/example2.png?raw=true" alt="Issue Low 2/4" style="width: 200px;"/></td></tr>
