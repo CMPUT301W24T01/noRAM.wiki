@@ -36,3 +36,15 @@
 
   </tr>
 </table>
+
+
+### Creating a Team Kanboard and Utilizing the Backlog
+
+<div style="display: flex;">
+    <div style="flex: 50%;">
+        <img src="https://github.com/CMPUT301W24T01/noRAM/blob/sandra/part2_res/backlog.png?raw=true" alt="Backlog1" style="width: 100%;">
+    </div>
+    <div style="flex: 50%;">
+        <img src="https://github.com/CMPUT301W24T01/noRAM/blob/sandra/part2_res/backlog2.png?raw=true" alt="Backlog2" style="width: 100%;">
+    </div>
+</div>
