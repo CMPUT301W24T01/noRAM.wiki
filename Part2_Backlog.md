@@ -23,3 +23,6 @@
 
   </tr>
 </table>
+
+
+### Examples Delegating Issues to Low, Medium and High Risj
