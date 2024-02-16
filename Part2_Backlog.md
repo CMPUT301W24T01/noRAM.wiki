@@ -24,7 +24,7 @@
   </tr>
 </table>
 
-### Effective Use of Labels to Distinguish between User Stories
+### Effective Use of Labels to Distinguish between User Stories: Administrator, Attendee and Organizer
 <div style="display: flex;">
     <div style="flex: 33.33%;">
         <img src="https://github.com/CMPUT301W24T01/noRAM/blob/sandra/part2_res/admin.png?raw=true" alt="Admin" style="width: 100%;">
@@ -62,3 +62,8 @@
         <img src="https://github.com/CMPUT301W24T01/noRAM/blob/sandra/part2_res/backlog2.png?raw=true" alt="Backlog2" style="width: 100%;">
     </div>
 </div>
+
+### Identifying and Planning the Tasks to be Completed by the Halfway Checkpoint
+
+![Halfway](https://github.com/CMPUT301W24T01/noRAM/blob/sandra/part2_res/Halfway.png?raw=true)
+
