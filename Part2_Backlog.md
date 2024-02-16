@@ -1,5 +1,7 @@
 ## Frozen Backlog
+A frozen version of our backlog can be found at https://github.com/orgs/CMPUT301W24T01/projects/7/views/1.
 
+The current working one can be found at https://github.com/orgs/CMPUT301W24T01/projects/1/views/1; it will change as we move through the project.
 
 ### Comments
 
