@@ -6,3 +6,4 @@
 ### Comments 
 
 - Done collaboratively with all members over a group session 
+- Used figma for the design
