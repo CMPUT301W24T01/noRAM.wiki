@@ -24,6 +24,20 @@
   </tr>
 </table>
 
+### Effective Use of Labels to Distinguish between User Stories
+<div style="display: flex;">
+    <div style="flex: 33.33%;">
+        <img src="[URL1](https://github.com/CMPUT301W24T01/noRAM/blob/sandra/part2_res/admin.png?raw=true)" alt="Admin" style="width: 100%;">
+    </div>
+    <div style="flex: 33.33%;">
+        <img src="URL2" alt="Description of Image 2" style="width: 100%;">
+    </div>
+    <div style="flex: 33.33%;">
+        <img src="URL3" alt="Description of Image 3" style="width: 100%;">
+    </div>
+</div>
+
+
 
 ### Examples Delegating Issues to Low, Medium and High Risk
 <table>
