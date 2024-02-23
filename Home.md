@@ -4,7 +4,7 @@ We are the coolest team around
 
 ## Team Members
 
-| Name          | CCID          |
+| CCID          | Name          |
 | ------------- | ------------- |
 | clventer      | WhoShotCupidd |
 | dewis         | ColeDewis     |
