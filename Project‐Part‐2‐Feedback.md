@@ -3,17 +3,23 @@ This documents the changes we have made to our planning in response to the feedb
 Backlog
 01.01.01 should not be "Add/edit the ability to create events" but Add/edit events.
 - Has been updated
+
 02.04.01 vague acceptance criteria. "UI created to show attendees can see event details in the app"
 - We clarified the acceptance
+
 03.02.01 Others cannot see their location should also be an acceptance criteria
 - Updated!
+
 Administrator functionality is part of half-way checkpoint. I think attendee and organizer user stories
 are more important.
 - Thank you for the feedback - we have updated our halfway requirements to focus more on attendee and organizer
+
 01.04.01 Yes images for events stored in the same way as profile pictures are stored in Database.
 - Thanks :D 
+
 01.06.01 - Add Ability to Share QR code?
 - We interpreted that issue as being that we can share QR codes (like the "share" button on your phone to share images)
+
 2.04.01 should not discuss announcements. They should be separate.
 
 You might want to consider making a Milestone class to track attendance and send notifications to the organizer.
@@ -22,6 +28,7 @@ Storyboard
 You do not have mockups or individual UI screens in you wiki.
 Did you manually draw those big red arrows?
 - We did :)
+
 Great UI. 
 Few suggestions below:
 In attendee storyboard, the "attend event" can be "find event" or "browse event"
