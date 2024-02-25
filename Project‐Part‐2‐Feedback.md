@@ -21,8 +21,10 @@ are more important.
 - We interpreted that issue as being that we can share QR codes (like the "share" button on your phone to share images)
 
 2.04.01 should not discuss announcements. They should be separate.
+- We removed announcements from this issue
 
 You might want to consider making a Milestone class to track attendance and send notifications to the organizer.
+- We added this to 01.05.01 - Add attendance milestones
 
 Storyboard
 You do not have mockups or individual UI screens in you wiki.
