@@ -19,6 +19,9 @@ Below is a link to the storyboard full image, as well as some photos. We suggest
 ### Focus on Organizer Views
 ![Storyboard, focused on organizer views](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/storyboard-organizer.png)
 
+### Individual UI Mockups
+
+
 ### Comments 
 
 - Done collaboratively with all members over a group session 
