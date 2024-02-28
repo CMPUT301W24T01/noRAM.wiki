@@ -44,8 +44,8 @@ Below is a link to the storyboard full image, as well as some photos. We suggest
 ![Storyboard, screen 19](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/screen19.png)
 ![Storyboard, screen 20](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/screen20.png)
 ![Storyboard, screen 21](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/screen21.png)
-#### Admin
 ![Storyboard, screen 22](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/screen22.png)
+#### Admin
 ![Storyboard, screen 23](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/screen23.png)
 ![Storyboard, screen 24](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/screen24.png)
 ![Storyboard, screen 25](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/screen25.png)
