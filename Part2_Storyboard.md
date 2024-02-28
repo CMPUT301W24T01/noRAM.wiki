@@ -20,10 +20,10 @@ Below is a link to the storyboard full image, as well as some photos. We suggest
 ![Storyboard, focused on organizer views](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/storyboard-organizer.png)
 
 ### Individual UI Mockups
-# Start
+#### Start
 ![Storyboard, screen 1](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/screen1.png)
 ![Storyboard, screen 2](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/screen2.png)
-# Attendee
+#### Attendee
 ![Storyboard, screen 3](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/screen3.png)
 ![Storyboard, screen 4](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/screen4.png)
 ![Storyboard, screen 5](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/screen5.png)
@@ -31,6 +31,7 @@ Below is a link to the storyboard full image, as well as some photos. We suggest
 ![Storyboard, screen 7](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/screen7.png)
 ![Storyboard, screen 8](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/screen8.png)
 ![Storyboard, screen 9](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/screen9.png)
+#### Organizer
 ![Storyboard, screen 10](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/screen10.png)
 ![Storyboard, screen 11](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/screen11.png)
 ![Storyboard, screen 12](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/screen12.png)
@@ -43,6 +44,7 @@ Below is a link to the storyboard full image, as well as some photos. We suggest
 ![Storyboard, screen 19](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/screen19.png)
 ![Storyboard, screen 20](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/screen20.png)
 ![Storyboard, screen 21](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/screen21.png)
+#### Admin
 ![Storyboard, screen 22](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/screen22.png)
 ![Storyboard, screen 23](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/screen23.png)
 ![Storyboard, screen 24](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/screen24.png)
