@@ -20,6 +20,7 @@ Below is a link to the storyboard full image, as well as some photos. We suggest
 ![Storyboard, focused on organizer views](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/storyboard-organizer.png)
 
 ### Individual UI Mockups
+![Storyboard, screen 1](https://github.com/CMPUT301W24T01/noRAM/blob/master/part2_res/screen1.png)
 
 
 ### Comments 
