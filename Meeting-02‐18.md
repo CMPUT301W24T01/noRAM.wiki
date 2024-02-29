@@ -1,38 +1,43 @@
 ### What did we do?
 Cole: Bottom navigation for the UI; setup initial QR check-in, currently blocked to finish (see below). Worked with Sandra for adding and deleting profile photos
 
-Carlin:
+Carlin: Working on adding events UI. Wasn't able to attend meeting due to being sick.
 
-Sandra:
+Sandra: Made photo upload UI, collaborated on getting cloud storage for images, did delete photo UI.
 
-Gabriel:
+Gabriel: Designed the attendee events page and the event info page. Did some of the backend integration for those pages.
 
-Ethan:
+Ethan: Created UI for attendee profile details. Created attendee class. Setup validation part for attendee profile details. Made some changes regarding TA feedback
 
-Christiaan:
+Christiaan: Database class, database integration for profiles and attendees, started working on profile generation.
 
 ### What will we be doing?
-Cole: Helping with verification of profile picture merge (autogeneration). Helping Carlin catchup by integrating his code with bottom nav, and doing QR generation + possibly poster uploads
+Cole: Helping with verification of profile picture merge (autogeneration). Helping Carlin catchup by integrating his code with bottom nav, and doing QR generation.
 
-Carlin:
+Carlin: Not here today, sick. But continuing on event creation/editing.
 
-Sandra:
+Sandra: Busy/out of town this weekend, but after 301 midterm have more time. Starting research into how to handle notifications.
 
-Gabriel:
+Gabriel: Starting to work on attendee event signups, and once DB is integrated with events testing of event list screen more. After 
 
-Ethan:
+Ethan: Starting to work on list of checked in attendees, and attendee check in counts
 
-Christiaan:
+Christiaan: Finishing profile photo auto-generation, have events added to database from Gabriel's code. Start on the "make attendees add info first time they use app" story.
 
 ### What is blocking?
 Cole: Needs events in the database in order to fully validate that Check-Ins work - will be working with Carlin to speed this up
 
-Carlin:
+Carlin: Not here today, sick :(
 
-Sandra:
+Sandra: No
 
-Gabriel:
+Gabriel: Needs events in databese
 
-Ethan:
+Ethan: Needs events in database
 
-Christiaan:
+Christiaan: No
+
+### TA Suggestions
+- Do UML earlier rather than later
+- Look into using Material UI pre-built stuff for UI, also maybe "react paper" for Java?
+- Make sure to post user story title in discussion forum title
