@@ -12,7 +12,7 @@ Ethan:
 Christiaan: 
 
 ### What will we be doing?
-ALL: 
+ALL: Focus on unit testing + app testing + UML tomorrow + friday for halfway checkpoint
 
 Cole: 
 
