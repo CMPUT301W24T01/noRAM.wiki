@@ -1,4 +1,5 @@
-This documents the changes we have made to our planning in response to the feedback we got
+# About
+This documents the changes we have made to our planning in response to the feedback we got for the submission.
 
 Backlog
 01.01.01 should not be "Add/edit the ability to create events" but Add/edit events.
@@ -28,6 +29,8 @@ You might want to consider making a Milestone class to track attendance and send
 
 Storyboard
 You do not have mockups or individual UI screens in you wiki.
+- We have went back and added all of these to the following page: [here](https://github.com/CMPUT301W24T01/noRAM/wiki/Part2_Storyboard_and_Mockups)
+
 Did you manually draw those big red arrows?
 - We did :)
 
