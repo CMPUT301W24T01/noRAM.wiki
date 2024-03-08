@@ -1,4 +1,38 @@
 ## Story Board Updates
 Below is a link to the updated storyboard full image, as well as some photos. This contains the full updated storyboard as well as individual screens that were updated/added. We suggest looking at the photos individually/downloading them so that you can zoom in. They were created with Figma. Zoomed in versions of the attendee specific, admin specific, and organizer specific photos below are also found in the repo in the same folder as the bottom two links.
 
-[Old Storyboard Link](https://github.com/CMPUT301W24T01/noRAM/wiki/Part2_Storyboard)
+[Old Storyboard Wiki Link](https://github.com/CMPUT301W24T01/noRAM/wiki/Part2_Storyboard)
+
+[Updated Story Board Image Link](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/updated_storyboard.png)
+
+### Full Storyboard
+![Story Board Image](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/updated_storyboard.png)
+
+### Focus on Attendee Views
+![Storyboard, Focused on Attendee Views](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/updated_attendee_storyboard.png)
+
+### Focus on Admin Views
+![Storyboard, focused on admin views](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/updated_admin_storyboard.png)
+
+### Focus on Organizer Views
+![Storyboard, focused on organizer views](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/updated_organizer_storyboard.png)
+
+
+### Updated/Added Individual UI Mockups
+#### Start
+![Storyboard, screen 1](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/updated_screen1.png)
+![Storyboard, screen 2](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/updated_screen2.png)
+(Newly Added!)
+#### Attendee
+![Storyboard, screen 3](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/updated_screen3.png)
+![Storyboard, screen 4](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/updated_screen4.png)
+#### Organizer
+![Storyboard, screen 5](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/updated_screen5.png)
+![Storyboard, screen 6](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/updated_screen6.png)
+#### Admin
+No new changes
+
+### Comments 
+
+- Done collaboratively with all members over a group session 
+- Used figma for the design
