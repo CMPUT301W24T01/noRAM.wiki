@@ -30,7 +30,7 @@ We are the coolest team around
      - Test Cases
          - Model Tests
          - Intent Tests
-     - UML
+     - [UML](https://github.com/CMPUT301W24T01/noRAM/wiki/Part3_UML)
      - [Backlog](https://github.com/CMPUT301W24T01/noRAM/wiki/Part3_Backlog)
      - [Storyboard Updates](https://github.com/CMPUT301W24T01/noRAM/wiki/Part3_Storyboard)
      - Storyboard Sequence
