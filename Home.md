@@ -23,7 +23,7 @@ We are the coolest team around
      - [CRC Cards](https://github.com/CMPUT301W24T01/noRAM/wiki/Part2_CRC_Cards)
      - [Backlog](https://github.com/CMPUT301W24T01/noRAM/wiki/Part2_Backlog)
 
-- Part 3 (Half-way Point)
+- Part 3 (Half-Way Checkpoint)
      - [Addressing Feedback](https://github.com/CMPUT301W24T01/noRAM/wiki/Project%E2%80%90Part%E2%80%902%E2%80%90Feedback)
      - [Code Base of Prototype](https://github.com/CMPUT301W24T01/noRAM/releases/tag/Half-Way-Checkpoint)
      - [Code Documentation (Javadocs)](https://github.com/CMPUT301W24T01/noRAM/tree/master/doc/javadocs)
