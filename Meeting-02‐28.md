@@ -1,15 +1,15 @@
 ### What did we do?
-Cole: Bottom navigation for the UI; setup initial QR check-in, currently blocked to finish (see below). Worked with Sandra for adding and deleting profile photos
+Cole: Bottom navigation for the UI; setup initial QR check-in (US 02.01.01), currently blocked to finish (see below). Worked with Sandra for adding and deleting profile photos (02.02.01 and 02.02.02)
 
-Carlin: Working on adding events UI. Wasn't able to attend meeting due to being sick.
+Carlin: Working on adding events UI (01.01.01). Wasn't able to attend meeting due to being sick.
 
-Sandra: Made photo upload UI, collaborated on getting cloud storage for images, did delete photo UI.
+Sandra: Made photo upload UI, collaborated on getting cloud storage for images, did delete photo UI. (02.02.01 and 02.02.02)
 
-Gabriel: Designed the attendee events page and the event info page. Did some of the backend integration for those pages.
+Gabriel: Designed the attendee events page and the event info page. Did some of the backend integration for those pages. (02.04.01, 02.08.01)
 
-Ethan: Created UI for attendee profile details. Created attendee class. Setup validation part for attendee profile details. Made some changes regarding TA feedback
+Ethan: Created UI for attendee profile details. (02.02.03) Created attendee class. Setup validation part for attendee profile details. (05.core) Made some changes regarding TA feedback
 
-Christiaan: Database class, database integration for profiles and attendees, started working on profile generation.
+Christiaan: Database class, database integration for profiles and attendees (02.06.01), started working on profile generation (02.05.01)
 
 ### What will we be doing?
 Cole: Helping with verification of profile picture merge (autogeneration). Helping Carlin catchup by integrating his code with bottom nav, and doing QR generation.
