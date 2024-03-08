@@ -32,7 +32,7 @@ We are the coolest team around
          - [Android UI/Intent Tests](https://github.com/CMPUT301W24T01/noRAM/tree/master/code/noRAM/app/src/androidTest/java/com/example/noram)
      - [UML](https://github.com/CMPUT301W24T01/noRAM/wiki/Part3_UML)
      - [Backlog](https://github.com/CMPUT301W24T01/noRAM/wiki/Part3_Backlog)
-     - [Mockup/Storyboard Updates](https://github.com/CMPUT301W24T01/noRAM/wiki/Part3_Storyboard)
+     - [Mockup/Storyboard Updates](https://github.com/CMPUT301W24T01/noRAM/wiki/Part3_Storyboard_and_Mockups)
      - Sprint Planning and Reviews
 
 
