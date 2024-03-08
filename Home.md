@@ -26,7 +26,7 @@ We are the coolest team around
 - Part 3 (Half-way Point)
      - Addressing Feedback
      - [Code Base of Prototype](https://github.com/CMPUT301W24T01/noRAM/releases/tag/Half-Way-Checkpoint)
-     - Code Documentation
+     - [Code Documentation (Javadocs)](https://github.com/CMPUT301W24T01/noRAM/tree/master/doc/javadocs)
      - Test Cases
      - UML
      - Backlog
