@@ -32,7 +32,8 @@ We are the coolest team around
          - Intent Tests
      - UML
      - Backlog
-     - User Interface Mockups and Storyboard Sequences
+     - User Interface Mockup
+     - Storyboard Sequence
      - Sprint Planning and Reviews
 
 
