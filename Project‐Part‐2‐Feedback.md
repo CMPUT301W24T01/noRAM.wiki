@@ -1,6 +1,8 @@
 # About
 This documents the changes we have made to our planning in response to the feedback we got for the submission.
 
+# Contents
+
 Backlog
 01.01.01 should not be "Add/edit the ability to create events" but Add/edit events.
 - Has been updated
