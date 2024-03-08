@@ -33,7 +33,7 @@ We are the coolest team around
      - [UML](https://github.com/CMPUT301W24T01/noRAM/wiki/Part3_UML)
      - [Backlog](https://github.com/CMPUT301W24T01/noRAM/wiki/Part3_Backlog)
      - [Mockup/Storyboard Updates](https://github.com/CMPUT301W24T01/noRAM/wiki/Part3_Storyboard_and_Mockups)
-     - Sprint Planning and Reviews
+     - [Sprint Planning and Reviews](https://github.com/CMPUT301W24T01/noRAM/wiki/Part3_Meetings)
 
 
 
