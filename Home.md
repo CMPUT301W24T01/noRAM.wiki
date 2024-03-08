@@ -28,6 +28,8 @@ We are the coolest team around
      - [Code Base of Prototype](https://github.com/CMPUT301W24T01/noRAM/releases/tag/Half-Way-Checkpoint)
      - [Code Documentation (Javadocs)](https://github.com/CMPUT301W24T01/noRAM/tree/master/doc/javadocs)
      - Test Cases
+         - Model Tests
+         - Intent Tests
      - UML
      - Backlog
      - User Interface Mockups and Storyboard Sequences
