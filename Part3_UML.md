@@ -7,6 +7,11 @@
 
 [UML Image Link (svg)](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/project_part3_UML.svg)
 
+Links to Zoomed In UML:
+[Left](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/project_part3_UML_left.png)
+[Right](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/project_part3_UML_right.png)
+[Top](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/project_part3_UML_top.png)
+
 ## Full UML Diagram
 ![Full UML](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/project_part3_UML.png)
 
