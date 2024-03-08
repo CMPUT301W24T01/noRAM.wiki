@@ -9,7 +9,9 @@ Similarly, [here's](https://github.com/orgs/CMPUT301W24T01/projects/1) a link to
 Below are some screenshots of the backlog state as of the submission deadline.
 
 ## Frozen Backlog
-
+![](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/Project_Backlog_Halfway.png)
 
 ## Completed User Stories
+![](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/Halfway_Completed_Issues_1.png)
+![](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/Halfway_Completed_Issues_2.png)
 
