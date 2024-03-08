@@ -28,8 +28,8 @@ We are the coolest team around
      - [Code Base of Prototype](https://github.com/CMPUT301W24T01/noRAM/releases/tag/Half-Way-Checkpoint)
      - [Code Documentation (Javadocs)](https://github.com/CMPUT301W24T01/noRAM/tree/master/doc/javadocs)
      - Test Cases
-         - Model Tests
-         - Intent Tests
+         - [Model/Controller Unit Tests](https://github.com/CMPUT301W24T01/noRAM/tree/master/code/noRAM/app/src/test/java/com/example/noram)
+         - [Android UI/Intent Tests](https://github.com/CMPUT301W24T01/noRAM/tree/master/code/noRAM/app/src/androidTest/java/com/example/noram)
      - [UML](https://github.com/CMPUT301W24T01/noRAM/wiki/Part3_UML)
      - [Backlog](https://github.com/CMPUT301W24T01/noRAM/wiki/Part3_Backlog)
      - [Storyboard Updates](https://github.com/CMPUT301W24T01/noRAM/wiki/Part3_Storyboard)
