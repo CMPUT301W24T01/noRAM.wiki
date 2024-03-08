@@ -1,3 +1,5 @@
+Note that this did not occur in the lab with the TA - but was still part of our organization.
+
 ### What did we do?
 ALL: Completed CRC, Storyboards, Mockups for Part 2 Submission
 
