@@ -24,3 +24,14 @@ We are the coolest team around
      - [Backlog](https://github.com/CMPUT301W24T01/noRAM/wiki/Part2_Backlog)
 
 - Part 3
+     - Addressing Feedback
+     - Code Base of Prototype
+     - Code Documentation
+     - Test Cases
+     - UML
+     - Backlog
+     - User Interface Mockups and Storyboard Sequences
+     - Sprint Planning and Reviews
+
+
+
