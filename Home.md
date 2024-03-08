@@ -31,7 +31,7 @@ We are the coolest team around
          - Model Tests
          - Intent Tests
      - UML
-     - Backlog
+     - [Backlog](https://github.com/CMPUT301W24T01/noRAM/wiki/Part3_Backlog)
      - User Interface Mockup
      - Storyboard Sequence
      - Sprint Planning and Reviews
