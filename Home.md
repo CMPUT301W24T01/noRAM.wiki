@@ -19,7 +19,7 @@ We are the coolest team around
      - [Team](https://github.com/CMPUT301W24T01/noRAM/tree/master/doc)
 
 - Part 2
-     - [Storyboard](https://github.com/CMPUT301W24T01/noRAM/wiki/Part2_Storyboard)
+     - [Storyboard](https://github.com/CMPUT301W24T01/noRAM/wiki/Part2_Storyboard_and_Mockups)
      - [CRC Cards](https://github.com/CMPUT301W24T01/noRAM/wiki/Part2_CRC_Cards)
      - [Backlog](https://github.com/CMPUT301W24T01/noRAM/wiki/Part2_Backlog)
 
