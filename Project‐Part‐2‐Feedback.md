@@ -38,7 +38,9 @@ In the organizer storyboard, the "menu" can be "dashboard". Alternatively, Menu 
 show "organized events" which when clicked shows a list of events. Upon selecting a
 specific event you should show "Edit event", "View attendance" etc. Just a suggestion.
 What you're doing right now seems to involve fewer clicks so do what you like more.
+- Thank you for the suggestions! When we get to the development of those sections we will definitely consider them.
 In admin mode, are you deleting a profile when its clicked, why ? I think there is a screen that's missing here.
+- The idea was a "hold-down" style of deletion, which might not have been communicated clearly.
 
 
 CRC
@@ -48,3 +50,4 @@ profile class is a rather awkward way of saying it.
 ProfileManager might not be needed. Profile class change name & pic etc.
 Notification displays a message to attendees
 Android activities (such as Event Check-In Activity) not shown in UML. 
+- Thank you for the suggestions - we've made sure to consider them in our app development and UML
