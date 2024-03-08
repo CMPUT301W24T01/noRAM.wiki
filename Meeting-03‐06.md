@@ -1,15 +1,15 @@
 ### What did we do?
-Cole: Finished QR Code check-in, added promotional QR codes, added ability to share QR codes. Helped finish getting profile photos done.
+Cole: Finished QR Code check-in (US 02.02.01), added promotional QR codes (01.07.01), added ability to share QR codes (01.06.01). Helped finish getting profile photos done. (02.02.01 and 02.02.02)
 
-Carlin: Finished adding and editing event functionality. Pushed fixes for UI critiques from group mates.
+Carlin: Finished adding and editing event functionality (01.01.01). Pushed fixes for UI critiques from group mates.
 
-Sandra: Add photos to attendee profile, add posters to events
+Sandra: Add photos to attendee profile (02.02.01 and 02.02.02), add posters to events (01.04.01)
 
-Gabriel: Backend connections with the attendee's event list, added home page for admin and base fragment for organizer's event list.
+Gabriel: Backend connections with the attendee's event list (02.04.01, 02.08.01), added home page for admin and base fragment for organizer's event list.
 
 Ethan: Made headers consistent across the attendee activity, started the initial information entry screen, and created a loading animation for main activity.
 
-Christiaan: Finished default photos 
+Christiaan: Finished default photos (02.05.01)
 
 ### What will we be doing?
 ALL: Focus on unit testing + app testing + UML tomorrow + friday for halfway checkpoint
@@ -20,7 +20,7 @@ Carlin: Finalizing and testing editing events. Working on UML diagram of app for
 
 Sandra: finish adding event posters, test cases, java docs, begin working on notifications and GPS functionality. 
 
-Gabriel: 
+Gabriel: Finishing event list for organizer section, then working on UML for project submission.
 
 Ethan: Finishing the initial information entry, working on making colours consistent, creating tests.
 
@@ -33,7 +33,7 @@ Carlin: None
 
 Sandra:None 
 
-Gabriel: 
+Gabriel: None
 
 Ethan: None
 
