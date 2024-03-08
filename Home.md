@@ -24,7 +24,7 @@ We are the coolest team around
      - [Backlog](https://github.com/CMPUT301W24T01/noRAM/wiki/Part2_Backlog)
 
 - Part 3 (Half-way Point)
-     - Addressing Feedback
+     - [Addressing Feedback](https://github.com/CMPUT301W24T01/noRAM/wiki/Project%E2%80%90Part%E2%80%902%E2%80%90Feedback)
      - [Code Base of Prototype](https://github.com/CMPUT301W24T01/noRAM/releases/tag/Half-Way-Checkpoint)
      - [Code Documentation (Javadocs)](https://github.com/CMPUT301W24T01/noRAM/tree/master/doc/javadocs)
      - Test Cases
