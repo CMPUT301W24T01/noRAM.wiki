@@ -4,14 +4,14 @@ We are the coolest team around
 
 ## Team Members
 
-| CCID          | Name          |
-| ------------- | ------------- |
-| clventer      | WhoShotCupidd |
-| dewis         | ColeDewis     |
-| elchung       | ethanchung936 | 
-| cboyles       | Semicarlin    | 
-| staskovi      | ServingCoder  |
-| gdumouli      | gdumouli      | 
+| CCID          | Github        | Name          |
+| ------------- | ------------- | ------------- | 
+| clventer      | WhoShotCupidd | Christiaan    | 
+| dewis         | ColeDewis     | Cole          | 
+| elchung       | ethanchung936 | Ethan         | 
+| cboyles       | Semicarlin    | Carlin        | 
+| staskovi      | ServingCoder  | Sandra        | 
+| gdumouli      | gdumouli      | Gabriel       | 
 
 ## Project Milestones 
 
