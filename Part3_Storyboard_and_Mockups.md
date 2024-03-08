@@ -33,6 +33,5 @@ Below is a link to the updated storyboard full image, as well as some photos. Th
 No new changes
 
 ### Comments 
-
-- Done collaboratively with all members over a group session 
+- Updated mockups and ui based on where the design of the app is going
 - Used figma for the design
