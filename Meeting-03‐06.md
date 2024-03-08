@@ -7,7 +7,7 @@ Sandra: Add photos to attendee profile (02.02.01 and 02.02.02), add posters to e
 
 Gabriel: Backend connections with the attendee's event list (02.04.01, 02.08.01), added home page for admin and base fragment for organizer's event list.
 
-Ethan: Made headers consistent across the attendee activity, started the initial information entry screen, and created a loading animation for main activity.
+Ethan: Made headers consistent across the attendee activity, started the initial information entry screen, and created a loading animation for main activity. (06.core)
 
 Christiaan: Finished default photos (02.05.01)
 
