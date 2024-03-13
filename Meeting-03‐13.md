@@ -12,7 +12,7 @@ Ethan: Finished the initial info screen, wrote unit tests, made the halfway poin
 Christiaan: Went through the codebase and refactored and commented along with creating the java
 
 ### What will we be doing?
-Cole: Continuing work on refactoring and QR re-use by organizers. Afterwards, focusing on some cleanup of small event ui and start looking at map.
+Cole: Continuing work on refactoring and QR re-use by organizers. Afterwards, focusing on some cleanup of small event ui and start looking at map. Look into the lag when opening app sometimes.
 
 Carlin: Working on signing into events and limiting the number of signups for an event
 
