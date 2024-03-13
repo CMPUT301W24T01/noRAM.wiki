@@ -1,38 +1,38 @@
 ### What did we do?
-Cole: 
+Cole: UML and Unit testing, work for finishing project part 3. Started doing some refactoring and working on QR code re-use in the app.
 
-Carlin: 
+Carlin: Finalized implementation and documentation for various organizer activities, cleansed database of test events
 
 Sandra:
 
-Gabriel: 
+Gabriel: Worked on UML. Created new pages for admin section and connected backend of events list
 
-Ethan: 
+Ethan: Finished the initial info screen, wrote unit tests, made the halfway point release, updated ui mockups, uploaded uml
 
-Christiaan: 
+Christiaan: Went through the codebase and refactored and commented along with creating the java
 
 ### What will we be doing?
-Cole: 
+Cole: Continuing work on refactoring and QR re-use by organizers. Afterwards, focusing on some cleanup of small event ui and start looking at map.
 
-Carlin: 
+Carlin: Working on signing into events and limiting the number of signups for an event
 
 Sandra: 
 
-Gabriel: 
+Gabriel: Focusing on development of the administrator section of the app for the near future. Creating a PR for some changes to the event list section.
 
-Ethan: 
+Ethan: Working on adding the organizer event view menu and then showing the list of checked in attendees 
 
-Christiaan: 
+Christiaan: Research + looking into notifications, starting to work on implementing sending and receiving notifications via firebase
 
 ### What is blocking?
-Cole:
+Cole: None 
 
-Carlin: 
+Carlin: None
 
 Sandra: 
 
-Gabriel: 
+Gabriel: None
 
-Ethan: 
+Ethan: None
 
-Christiaan: 
+Christiaan: None
