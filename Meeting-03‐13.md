@@ -3,7 +3,7 @@ Cole: UML and Unit testing, work for finishing project part 3. Started doing som
 
 Carlin: Finalized implementation and documentation for various organizer activities, cleansed database of test events
 
-Sandra:
+Sandra: Focused on the UML for the application and helped with wiki. 
 
 Gabriel: Worked on UML. Created new pages for admin section and connected backend of events list
 
@@ -16,7 +16,7 @@ Cole: Continuing work on refactoring and QR re-use by organizers. Afterwards, fo
 
 Carlin: Working on signing into events and limiting the number of signups for an event
 
-Sandra: 
+Sandra: 1: Event posters appearing on the event pages. 2: Figuring out how to get a map into the application. 3: Sorting out android location permissions
 
 Gabriel: Focusing on development of the administrator section of the app for the near future. Creating a PR for some changes to the event list section.
 
@@ -29,7 +29,7 @@ Cole: None
 
 Carlin: None
 
-Sandra: 
+Sandra: none
 
 Gabriel: None
 
