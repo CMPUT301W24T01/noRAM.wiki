@@ -16,7 +16,7 @@ Cole: Trying to make some improvements to QR code re-use, then
 
 Carlin: Continuing to work on the assigned user stories, refactoring, and writing tests for new features
 
-Sandra: Continuing work on the map integration with the app.
+Sandra: Work on the map integration with the app. First get map into the app, then get geolocation permissions, and have those be toggle-able
 
 Gabriel: Finishing up some final stuff for the admin page
 
