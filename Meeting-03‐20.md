@@ -1,38 +1,41 @@
 ### What did we do?
-Cole: 
+Cole: Working on QR reuse and refactoring the event+attendee validation logic so that it could be unit tested, + writing those unit tests.
 
-Carlin: 
+Carlin: Working on a few user stories that revolve around attendee sign-ups/check-ins
 
-Sandra:
+Sandra: download photos from cloud and displayed event photos in event list. Minor UI fixes. Begun working on map functionality.
 
-Gabriel: 
+Gabriel: Worked on the admin subpages and the functionality to remove data from the database
 
-Ethan: 
+Ethan: Created the menu navigation from event page to view more details
 
-Christiaan: 
+Christiaan: Focused on sending + receiving notifications using the app, using firebase + some google stuff
 
 ### What will we be doing?
-Cole: 
+Cole: Trying to make some improvements to QR code re-use, then 
 
-Carlin: 
+Carlin: Continuing to work on the assigned user stories, refactoring, and writing tests for new features
 
-Sandra: 
+Sandra: Continuing work on the map integration with the app.
 
-Gabriel: 
+Gabriel: Finishing up some final stuff for the admin page
 
-Ethan: 
+Ethan: Display checked in users and stats for milestones
 
-Christiaan: 
+Christiaan: Continuing to focus on notifications until that is complete, then picking up wherever is necessary.
 
 ### What is blocking?
-Cole:
+Cole: None for now
 
-Carlin: 
+Carlin: None
 
-Sandra: 
+Sandra: Time
 
-Gabriel: 
+Gabriel: None
 
-Ethan: 
+Ethan: None
 
-Christiaan: 
+Christiaan: None
+
+## TA Notes:
+- The first screen might be bad for our presentation: we likely want to remove it.
