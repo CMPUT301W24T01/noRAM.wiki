@@ -1,38 +1,38 @@
 ### What did we do?
-Cole: 
+Cole: Confetti page on sign in, full integration of organizer information with events, so that events are properly associated with an organizer object.
 
-Carlin: 
+Carlin: Implemented attendee signups and organizer signup limiting in addition to UI changes.
 
-Sandra:
+Sandra: Got the maps and accessing location working. 
 
-Gabriel: 
+Gabriel: Worked on refactoring, improved admin attendee
 
-Ethan: 
+Ethan: Added a list of event attendees and the number of times they've checked in
 
-Christiaan: 
+Christiaan: Have notifications all finalized and implemented the ability to just send to the organizer
 
 ### What will we be doing?
-Cole: 
+Cole: Mainly will be focusing on app consistency - doing a lot of cleanup to try and improve the UI as well. finally organizer dashboard
 
 Carlin: 
 
-Sandra: 
+Sandra: Getting all attendees of an event to show up on the map for an organizer. Create a back-button from the map back to event page.
 
-Gabriel: 
+Gabriel: Work on the home page to make it more consistent and beautiful. 
 
-Ethan: 
+Ethan: Remove the initial info page and add event milestones
 
-Christiaan: 
+Christiaan: Adding a notification page where all the past notifications can be seen. Might work on the main screen
 
 ### What is blocking?
 Cole:
 
-Carlin: 
+Carlin: None
 
-Sandra: 
+Sandra: None
 
-Gabriel: 
+Gabriel: None
 
-Ethan: 
+Ethan: None
 
-Christiaan: 
+Christiaan: None
