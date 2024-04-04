@@ -1,7 +1,7 @@
 ### What did we do?
 Cole: Worked on an organizer dashboard page for the app, as well as making UI improvements across different screens.
 
-Carlin: 
+Carlin: Implemented the ability for organizers to view signed-up attendees, also bug fixing.
 
 Sandra:
 
@@ -16,7 +16,7 @@ ALL: Need to do some more intent tests + UML for the deadline
 
 Cole: A carousel on the main page + finishing dashboard, then focus will be on beautification and testing
 
-Carlin: 
+Carlin: Polishing, UI improvements, implement loading screens.
 
 Sandra: 
 
@@ -29,7 +29,7 @@ Christiaan:
 ### What is blocking?
 Cole: Nothing as of now
 
-Carlin: 
+Carlin: Nothing
 
 Sandra: 
 
