@@ -1,5 +1,5 @@
 ### What did we do?
-Cole: 
+Cole: Worked on an organizer dashboard page for the app, as well as making UI improvements across different screens.
 
 Carlin: 
 
@@ -12,7 +12,9 @@ Ethan:
 Christiaan: 
 
 ### What will we be doing?
-Cole: 
+ALL: Need to do some more intent tests + UML for the deadline
+
+Cole: A carousel on the main page + finishing dashboard, then focus will be on beautification and testing
 
 Carlin: 
 
@@ -25,7 +27,7 @@ Ethan:
 Christiaan: 
 
 ### What is blocking?
-Cole:
+Cole: Nothing as of now
 
 Carlin: 
 
