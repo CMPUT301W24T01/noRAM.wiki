@@ -5,7 +5,7 @@ Carlin:
 
 Sandra:
 
-Gabriel: 
+Gabriel: Worked on the main page UI, reworking the Admin subpages (backend and frontend) and refactoring code
 
 Ethan: 
 
@@ -18,7 +18,7 @@ Carlin:
 
 Sandra: 
 
-Gabriel: 
+Gabriel: Will work on the backend of the event lists of attendees and organizers
 
 Ethan: 
 
@@ -31,7 +31,7 @@ Carlin:
 
 Sandra: 
 
-Gabriel: 
+Gabriel: Nothing!
 
 Ethan: 
 
