@@ -7,7 +7,7 @@ Sandra:
 
 Gabriel: Worked on the main page UI, reworking the Admin subpages (backend and frontend) and refactoring code
 
-Ethan: 
+Ethan: Added the milestone screen and notifications when a milestone is reached. Also fixed some smaller issues.
 
 Christiaan: 
 
@@ -22,7 +22,7 @@ Sandra:
 
 Gabriel: Will work on the backend of the event lists of attendees and organizers
 
-Ethan: 
+Ethan: Work on lists displaying no info message, changing the app icon, change event menu to be more concise.
 
 Christiaan: 
 
@@ -35,6 +35,6 @@ Sandra:
 
 Gabriel: Nothing!
 
-Ethan: 
+Ethan: Nothing
 
 Christiaan: 
