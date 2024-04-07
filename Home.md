@@ -36,6 +36,15 @@ We are the coolest team around
      - [Sprint Planning and Reviews](https://github.com/CMPUT301W24T01/noRAM/wiki/Part3_Meetings)
 
 - Part 4 (Final Checkpoint)
-
+     - [Addressing Feedback](https://github.com/CMPUT301W24T01/noRAM/wiki/Part4_Feedback)
+     - [Code Base of Prototype]
+     - [Code Documentation (Javadocs)](https://github.com/CMPUT301W24T01/noRAM/tree/master/doc/javadocs)
+     - Test Cases
+         - [Model/Controller Unit Tests](https://github.com/CMPUT301W24T01/noRAM/tree/master/code/noRAM/app/src/test/java/com/example/noram)
+         - [Android UI/Intent Tests](https://github.com/CMPUT301W24T01/noRAM/tree/master/code/noRAM/app/src/androidTest/java/com/example/noram)
+     - [UML](https://github.com/CMPUT301W24T01/noRAM/wiki/Part4_UML)
+     - [Backlog](https://github.com/CMPUT301W24T01/noRAM/wiki/Part4_Backlog)
+     - [Mockup/Storyboard Updates](https://github.com/CMPUT301W24T01/noRAM/wiki/Part4_Storyboard)
+     - [Sprint Planning and Reviews](https://github.com/CMPUT301W24T01/noRAM/wiki/Part4_Meetings)
 
 
