@@ -17,7 +17,7 @@ At the bottom of the full storyboard views, you can see the individual mockups w
 ![Storyboard, focused on admin views](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/updated_admin_storyboard.png)
 
 ### Focus on Organizer Views
-![Storyboard, focused on organizer views](https://github.com/CMPUT301W24T01/noRAM/blob/master/part4_res/organizer_dashboard_updated.PNG)
+![Storyboard, focused on organizer views](https://github.com/CMPUT301W24T01/noRAM/blob/master/part4_res/updated_organizer.PNG)
 
 
 ### Updated/Added Individual UI Mockups
@@ -38,7 +38,7 @@ No new changes
 ### Home page
 ![Storyboard, screen 1](https://github.com/CMPUT301W24T01/noRAM/blob/master/part4_res/homePage_updated.PNG)
 ### Organizer dashboard
-![Storyboard, screen 2](https://github.com/CMPUT301W24T01/noRAM/blob/master/part4_res/updated_organizer.PNG)
+![Storyboard, screen 2](https://github.com/CMPUT301W24T01/noRAM/blob/master/part4_res/organizer_dashboard_updated.PNG)
 ### Organizer's event info page
 ![Storyboard, screen 3](https://github.com/CMPUT301W24T01/noRAM/blob/master/part4_res/organizer_event_info_updated.PNG)
 
