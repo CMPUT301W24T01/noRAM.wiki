@@ -1,15 +1,15 @@
 ### What did we do?
-Cole: UML and Unit testing, work for finishing project part 3. Started doing some refactoring and working on QR code re-use in the app.
+Cole: UML and Unit testing, work for finishing project part 3. Started doing some refactoring and working on QR code re-use in the app. (01.01.02)
 
-Carlin: Finalized implementation and documentation for various organizer activities, cleansed database of test events
+Carlin: Finalized implementation and documentation for various organizer activities, cleansed database of test events. (01.01.01, 01.10.01)
 
 Sandra: Focused on the UML for the application and helped with wiki. 
 
-Gabriel: Worked on UML. Created new pages for admin section and connected backend of events list
+Gabriel: Worked on UML. Created new pages for admin section and connected backend of events list. (04.04.01)
 
-Ethan: Finished the initial info screen, wrote unit tests, made the halfway point release, updated ui mockups, uploaded uml
+Ethan: Finished the initial info screen, wrote unit tests, made the halfway point release, updated ui mockups, uploaded uml (02.02.03)
 
-Christiaan: Went through the codebase and refactored and commented along with creating the java
+Christiaan: Went through the codebase and refactored and commented along with creating the javadocs. 
 
 ### What will we be doing?
 Cole: Continuing work on refactoring and QR re-use by organizers. Afterwards, focusing on some cleanup of small event ui and start looking at map. Look into the lag when opening app sometimes.
