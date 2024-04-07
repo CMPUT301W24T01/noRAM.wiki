@@ -1,15 +1,15 @@
 ### What did we do?
-Cole: Working on QR reuse and refactoring the event+attendee validation logic so that it could be unit tested, + writing those unit tests.
+Cole: Working on QR reuse and refactoring the event+attendee validation logic so that it could be unit tested, + writing those unit tests. (01.01.02)
 
-Carlin: Working on a few user stories that revolve around attendee sign-ups/check-ins
+Carlin: Working on a few user stories that revolve around attendee sign-ups/check-ins. (02.07.01)
 
-Sandra: download photos from cloud and displayed event photos in event list. Minor UI fixes. Begun working on map functionality.
+Sandra: download photos from cloud and displayed event photos in event list. Minor UI fixes. Begun working on map functionality. (01.08.01)
 
-Gabriel: Worked on the admin subpages and the functionality to remove data from the database
+Gabriel: Worked on the admin subpages and the functionality to remove data from the database. 
 
-Ethan: Created the menu navigation from event page to view more details
+Ethan: Created the menu navigation from event page to view more details. (08.Core)
 
-Christiaan: Focused on sending + receiving notifications using the app, using firebase + some google stuff
+Christiaan: Focused on sending + receiving notifications using the app, using firebase + some google stuff (01.03.01, 02.03.01)
 
 ### What will we be doing?
 Cole: Trying to make some improvements to QR code re-use, then 
