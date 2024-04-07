@@ -7,7 +7,7 @@ Sandra: Focused on the UML for the application and helped with wiki.
 
 Gabriel: Worked on UML. Created new pages for admin section and connected backend of events list. (04.04.01)
 
-Ethan: Finished the initial info screen, wrote unit tests, made the halfway point release, updated ui mockups, uploaded uml (02.02.03)
+Ethan: Finished the initial info screen, wrote unit tests, made the halfway point release, updated ui mockups, uploaded uml (06.Core, 02.02.03)
 
 Christiaan: Went through the codebase and refactored and commented along with creating the javadocs. 
 
