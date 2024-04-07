@@ -1,15 +1,15 @@
 ### What did we do?
-Cole: Worked on an organizer dashboard page for the app, as well as making UI improvements across different screens.
+Cole: Worked on an organizer dashboard page for the app, as well as making UI improvements across different screens. (13.Core)
 
-Carlin: Implemented the ability for organizers to view signed-up attendees, also bug fixing.
+Carlin: Implemented the ability for organizers to view signed-up attendees, also bug fixing. (01.10.01)
 
-Sandra: I implemented a working map, with markers to show organizers and attendees of an event. I also did location request persistence across the app.
+Sandra: I implemented a working map, with markers to show organizers and attendees of an event. I also did location request persistence across the app. (01.08.01, 03.02.01)
 
-Gabriel: Worked on the main page UI, reworking the Admin subpages (backend and frontend) and refactoring code
+Gabriel: Worked on the main page UI, reworking the Admin subpages (backend and frontend) and refactoring code. 
 
-Ethan: Added the milestone screen and notifications when a milestone is reached. Also fixed some smaller issues.
+Ethan: Added the milestone screen and notifications when a milestone is reached. Also fixed some smaller issues. (11.Core)
 
-Christiaan: Finished the notification dashboard for attendees along with optimizing sending notifications. 
+Christiaan: Finished the notification dashboard for attendees along with optimizing sending notifications. (11.Core)
 
 ### What will we be doing?
 ALL: Need to do some more intent tests + UML for the deadline
