@@ -8,16 +8,16 @@ At the bottom of the full storyboard views, you can see the individual mockups w
 [Updated Story Board Image Link](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/updated_storyboard.png)
 
 ### Full Storyboard
-![Story Board Image](https://github.com/CMPUT301W24T01/noRAM/blob/master/part4_res/updated_storyboard.PNG)
+![Story Board Image](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/updated_storyboard.png)
 
 ### Focus on Attendee Views
-![Storyboard, Focused on Attendee Views](https://github.com/CMPUT301W24T01/noRAM/blob/master/part4_res/Updated_attendee_side.PNG)
+![Storyboard, Focused on Attendee Views](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/updated_attendee_storyboard.png)
 
 ### Focus on Admin Views
 ![Storyboard, focused on admin views](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/updated_admin_storyboard.png)
 
 ### Focus on Organizer Views
-![Storyboard, focused on organizer views](https://github.com/CMPUT301W24T01/noRAM/blob/master/part4_res/updated_organizer.PNG)
+![Storyboard, focused on organizer views](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/updated_organizer_storyboard.png)
 
 
 ### Updated/Added Individual UI Mockups
@@ -34,13 +34,6 @@ At the bottom of the full storyboard views, you can see the individual mockups w
 #### Admin
 No new changes
 
-### Updated Individual UI Mockups for Part 4
-### Home page
-![Storyboard, screen 1](https://github.com/CMPUT301W24T01/noRAM/blob/master/part4_res/homePage_updated.PNG)
-### Organizer dashboard
-![Storyboard, screen 2](https://github.com/CMPUT301W24T01/noRAM/blob/master/part4_res/organizer_dashboard_updated.PNG)
-### Organizer's event info page
-![Storyboard, screen 3](https://github.com/CMPUT301W24T01/noRAM/blob/master/part4_res/organizer_event_info_updated.PNG)
 
 ### Comments 
 - Updated mockups and ui based on where the design of the app is going
