@@ -5,7 +5,9 @@ At the bottom of the full storyboard views, you can see the individual mockups w
 
 [Old Storyboard Wiki Link](https://github.com/CMPUT301W24T01/noRAM/wiki/Part2_Storyboard_and_Mockups)
 
-[Updated Story Board Image Link](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/updated_storyboard.png)
+[Part 3 Storyboard Link](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/updated_storyboard.png)
+
+[Final Storyboard Link](https://github.com/CMPUT301W24T01/noRAM/blob/master/part4_res/updated_storyboard.PNG)
 
 ### Full Storyboard
 ![Story Board Image](https://github.com/CMPUT301W24T01/noRAM/blob/master/part4_res/updated_storyboard.PNG)
