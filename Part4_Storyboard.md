@@ -7,7 +7,7 @@ At the bottom of the full storyboard views, you can see the individual mockups w
 
 [Part 3 Storyboard Link](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/updated_storyboard.png)
 
-[Final Storyboard Link](https://github.com/CMPUT301W24T01/noRAM/blob/master/part4_res/updated_storyboard.PNG)
+[Part 4 Storyboard Link](https://github.com/CMPUT301W24T01/noRAM/blob/master/part4_res/updated_storyboard.PNG)
 
 ### Full Storyboard
 ![Story Board Image](https://github.com/CMPUT301W24T01/noRAM/blob/master/part4_res/updated_storyboard.PNG)
@@ -22,7 +22,7 @@ At the bottom of the full storyboard views, you can see the individual mockups w
 ![Storyboard, focused on organizer views](https://github.com/CMPUT301W24T01/noRAM/blob/master/part4_res/updated_organizer.PNG)
 
 
-### Updated/Added Individual UI Mockups
+### Updated/Added Individual UI Mockups for Part 3
 #### Start
 ![Storyboard, screen 1](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/updated_screen1.png)
 ![Storyboard, screen 2](https://github.com/CMPUT301W24T01/noRAM/blob/master/part3_res/updated_screen2.png)
@@ -45,5 +45,5 @@ No new changes
 ![Storyboard, screen 3](https://github.com/CMPUT301W24T01/noRAM/blob/master/part4_res/organizer_event_info_updated.PNG)
 
 ### Comments 
-- Updated mockups and ui based on where the design of the app is going
+- Updated mockups and ui based on the final design of the app
 - Used figma for the design
