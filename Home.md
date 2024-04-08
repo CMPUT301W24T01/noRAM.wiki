@@ -1,6 +1,6 @@
 # Welcome to the noRAM wiki!
 
-We are the coolest team around 
+We are the coolest team around. See the project milestones section below for information about submissions for each deadline.
 
 ## Team Members
 
