@@ -1,1 +1,2 @@
-a
+# Comments
+We added extra issues as they came up throughout development, and have now completed all outstanding issues we had in our backlog. The backlog can be found [here](https://github.com/orgs/CMPUT301W24T01/projects/1) to see the current state. Below is a sample screenshot and all of our issue board.
