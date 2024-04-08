@@ -3,9 +3,9 @@
 - Two links are included to the png and svg formats of the UML diagram
 - The diagram is also included on this page as well as zoomed in portions
 
-[UML Image Link (png)](https://github.com/CMPUT301W24T01/noRAM/blob/master/part4_res/Project_Part4_UML.png)
-
 [UML Image Link (svg)](https://github.com/CMPUT301W24T01/noRAM/blob/master/part4_res/Project_Part4_UML.svg) *The best viewing format due to the size*
+
+[UML Image Link (png)](https://github.com/CMPUT301W24T01/noRAM/blob/master/part4_res/Project_Part4_UML.png)
 
 Links to Zoomed In UML:
 [Bottom Left](https://github.com/CMPUT301W24T01/noRAM/blob/master/part4_res/project_part4_UML_bottomleft.png)
