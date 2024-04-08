@@ -21,7 +21,7 @@ updateDBAttendee()
 getDefaultProfilePhoto(): Boolean
 setDefaultProfilePhoto(defaultProfilePhoto: Boolean)
 getProfilePhotoString(): String
-- We've moved changeColor() and the image generation methods from Attendee to the new class of ProfilePhotoGenerator
+- We've moved changeColor() and the image generation methods from Attendee to the new class of ProfilePhotoGenerator. We added the missing method and visibilities to our UML diagram.
 
 Tests:
 Unit tests for Attendee, Event and QRCode class.
