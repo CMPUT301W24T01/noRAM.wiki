@@ -37,7 +37,7 @@ We are the coolest team around. See the project milestones section below for inf
 
 - Part 4 (Final Checkpoint)
      - [Addressing Feedback](https://github.com/CMPUT301W24T01/noRAM/wiki/Part4_Feedback)
-     - [Code Base of Prototype]
+     - [Code Base of Prototype](https://github.com/CMPUT301W24T01/noRAM/releases/tag/Final-Checkpoint)
      - [Code Documentation (Javadocs)](https://github.com/CMPUT301W24T01/noRAM/tree/master/doc/javadocs)
      - Test Cases
          - [Model/Controller Unit Tests](https://github.com/CMPUT301W24T01/noRAM/tree/master/code/noRAM/app/src/test/java/com/example/noram)
