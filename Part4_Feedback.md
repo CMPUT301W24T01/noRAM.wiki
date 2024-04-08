@@ -16,6 +16,7 @@ Comprehensive connectivity to the backend.
 
 UML: good work.
 changeColor () can be outside Attendee. generateAndReturnDefaultProfilePhoto missing in UML.
+- We've moved changeColor() and the image generation methods from Attendee to the new class of ProfilePhotoGenerator
 What is the visibility for following in attendees?
 updateDBAttendee()
 getDefaultProfilePhoto(): Boolean
